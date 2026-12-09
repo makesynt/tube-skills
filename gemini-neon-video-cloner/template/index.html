@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-composition-id="type-a-tech-promo" data-width="1920" data-height="1080" data-fps="30" data-duration="9.0">
+<head>
+  <meta charset="UTF-8" />
+  <title>Type A Sleek Tech Promo Starter — Gemini Neon Video Cloner</title>
+  <style>
+    :root {
+      --bg-abyss: #05070B;
+      --accent-1: #38BDF8;
+      --accent-2: #818CF8;
+      --glow-1: rgba(56, 189, 248, 0.18);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1920px; height: 1080px; overflow: hidden;
+      background: var(--bg-abyss);
+      font-family: "Inter", "Plus Jakarta Sans", "Noto Sans SC", system-ui, sans-serif;
+      color: #F8FAFC;
+      -webkit-font-smoothing: antialiased;
+    }
+    #stage {
+      position: relative; width: 1920px; height: 1080px;
+      perspective: 1450px; transform-style: preserve-3d;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .grid-floor {
+      position: absolute; inset: -120px;
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse 68% 62% at 50% 50%, #000 25%, transparent 82%);
+    }
+    .light-pool {
+      position: absolute; width: 960px; height: 640px; border-radius: 50%;
+      background: radial-gradient(circle, var(--glow-1) 0%, rgba(129,140,248,0.08) 45%, transparent 72%);
+      filter: blur(60px); pointer-events: none;
+    }
+    .hero-slate {
+      position: relative; width: 1320px; padding: 68px 76px;
+      background:
+        linear-gradient(165deg, rgba(20, 26, 38, 0.88) 0%, rgba(9, 12, 19, 0.94) 100%) padding-box,
+        linear-gradient(135deg, rgba(255,255,255,0.28) 0%, rgba(255,255,255,0.05) 48%, rgba(56,189,248,0.24) 100%) border-box;
+      border: 1px solid transparent; border-radius: 28px;
+      box-shadow: 0 40px 100px -20px rgba(0,0,0,0.82), inset 0 1px 0 rgba(255,255,255,0.14);
+      transform-style: preserve-3d;
+    }
+    .headline {
+      font-size: 68px; font-weight: 800; letter-spacing: -0.038em; line-height: 1.08;
+      background: linear-gradient(180deg, #FFFFFF 0%, #CBD5E1 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .subline {
+      margin-top: 18px; font-size: 24px; color: #94A3B8; letter-spacing: -0.01em;
+    }
+    .bento-row {
+      margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px;
+      transform-style: preserve-3d;
+    }
+    .bento-card {
+      padding: 30px 32px; border-radius: 20px;
+      background:
+        linear-gradient(160deg, rgba(30, 41, 59, 0.56), rgba(15, 23, 42, 0.78)) padding-box,
+        linear-gradient(135deg, rgba(255,255,255,0.18), rgba(255,255,255,0.03)) border-box;
+      border: 1px solid transparent;
+      box-shadow: 0 22px 48px -14px rgba(0,0,0,0.65);
+    }
+    .metric-val {
+      font-size: 54px; font-weight: 800; letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums; color: #F8FAFC;
+    }
+    .metric-lbl { margin-top: 8px; font-size: 18px; color: #94A3B8; }
+    .metric-tag {
+      display: inline-block; margin-top: 14px; font-size: 15px; font-weight: 600;
+      color: var(--accent-1);
+    }
+    /* Stationary anti-flicker optical layers */
+    #static-vignette {
+      position: fixed; inset: 0; pointer-events: none; z-index: 50;
+      background: radial-gradient(circle at 50% 50%, transparent 56%, rgba(2, 4, 9, 0.72) 100%);
+    }
+    #static-grain {
+      position: fixed; inset: 0; pointer-events: none; z-index: 51; opacity: 0.032;
+      background-image: radial-gradient(rgba(255,255,255,0.75) 0.6px, transparent 0.6px);
+      background-size: 4px 4px;
+    }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <div class="grid-floor"></div>
+    <div class="light-pool" id="pool"></div>
+    <div class="hero-slate" id="slate">
+      <h1 class="headline" id="headline">Deterministic Motion. Zero Keyframes.</h1>
+      <p class="subline" id="subline">1M Multimodal Context · Frame-Diff Verified · 60fps Crisp Vector Precision</p>
+      <div class="bento-row">
+        <div class="bento-card"><div class="metric-val" id="m0">97.4%</div><div class="metric-lbl">Temporal Fidelity</div><span class="metric-tag">+33% vs 1-Pass</span></div>
+        <div class="bento-card"><div class="metric-val" id="m1">$0.15</div><div class="metric-lbl">Cached Context Cost</div><span class="metric-tag">-95% per 1M tok</span></div>
+        <div class="bento-card"><div class="metric-val" id="m2">#1</div><div class="metric-lbl">Coding Agent Rank</div><span class="metric-tag">Index 58.6</span></div>
+      </div>
+    </div>
+  </div>
+  <div id="static-vignette"></div>
+  <div id="static-grain"></div>
+</body>
+</html>

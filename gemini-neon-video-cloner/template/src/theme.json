@@ -1,0 +1,13 @@
+{
+  "brandName": "NEON PULSE",
+  "accentPrimary": "#38BDF8",
+  "accentSecondary": "#818CF8",
+  "accentGlow": "rgba(56, 189, 248, 0.18)",
+  "heroHeadline": "Deterministic Motion. Zero Keyframes.",
+  "heroSubline": "1M Multimodal Context · Frame-Diff Verified · 60fps Crisp Vector Precision",
+  "metrics": [
+    { "label": "Temporal Fidelity", "value": "97.4%", "delta": "+33% vs 1-Pass" },
+    { "label": "Cached Context Cost", "value": "$0.15", "delta": "-95% per 1M tok" },
+    { "label": "Coding Agent Rank", "value": "#1", "delta": "Index 58.6" }
+  ]
+}

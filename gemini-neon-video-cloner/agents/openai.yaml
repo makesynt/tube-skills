@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gemini Neon Video Cloner"
+  short_description: "Reverse-engineer & brand-remix sleek motion graphics videos (Apple/Linear/Stripe style) in deterministic code with V1->V2->V3 frame-diff QA"
+  default_prompt: "Use $gemini-neon-video-cloner to probe this reference video, reconstruct its exact motion choreography in deterministic HTML/CSS3D/GSAP code through V1->V2->V3 frame-diff verification, and remix it with my brand."
