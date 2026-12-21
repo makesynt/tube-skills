@@ -1,0 +1,4 @@
+interface:
+  display_name: "原创超现实短片"
+  short_description: "从原创故事出发，完成按帧分镜、Blender 三维试拍与自动验收、单镜返修及倒序配乐合片"
+  default_prompt: "使用 $surreal-short-film 将我的创意整理成按帧分镜表，指出最值得试拍的三秒，说明三维制作与自动验收方案，并给出声音留白建议。"
