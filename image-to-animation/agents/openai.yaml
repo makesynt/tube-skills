@@ -1,0 +1,4 @@
+interface:
+  display_name: "一张图生成动画"
+  short_description: "用照片或插画设计连续镜头，制作动态样片并逐帧检查动作和转场"
+  default_prompt: "使用 $image-to-animation 帮我看这张图，保留主要特征，选一个最值得拍的动作，设计三个连贯的镜头并制作动态样片。"

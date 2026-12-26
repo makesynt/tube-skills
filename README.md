@@ -1,51 +1,51 @@
 # Tube Skills
 
-Six agent skills for building a repeatable YouTube research, packaging, and retention workflow.
+Agent skills and production tools for YouTube creators. Research a topic, write the opening, plan shots, and build editable animations.
 
-## Skills
+**从一张图开始**　[一张图生成动画](image-to-animation/) · [中文使用指南](image-to-animation/references/guide.md) · [分镜与动画指令](image-to-animation/SKILL.md)
 
-- `youtube-audience-bullseye-builder`: define a five-ring target audience and content mix.
-- `youtube-trend-jacking-finder`: find timely YouTube topics that fit the channel promise.
-- `youtube-competitor-outlier-pulse`: identify recent competitor videos that outperform their channel baseline.
-- `youtube-channel-deep-analysis`: compare winners and losers to extract repeatable patterns.
-- `youtube-title-strategist`: generate and score titles for clarity, specificity, and click intent.
-- `youtube-retention-script-builder`: turn a hook and topic into a paced retention plan and production-ready script structure.
-- `gemini-neon-animation`: create cinematic 3D/WebGL animations (Storybook 3D, Photorealism, Retro, Constellation Line Art, or custom reference styles) with Gemini 4 Neon as a standalone HTML + 1080p MP4, with optional Gemini TTS & Google Lyria music upgrade via `.env`. Includes a zero-setup copy-paste prompt (`prompts/copy-paste-prompt.md`).
-- `gemini-neon-cinematic`: create Ghibli-inspired 2D hand-drawn cinematic sequences (tapered ink lines, watercolor/gouache painted plates, acting on twos) with Gemini 4 Neon as a standalone HTML + 1080p MP4, with optional Gemini TTS & Google Lyria score.
-- `gemini-neon-documentary`: create narrated investigative, historical, science, and engineering documentaries with Gemini 4 Neon — combining a continuous-camera 3D-parallax Evidence Board (verified public-domain archival photos, nautical/blueprint/microfilm surfaces, voice-locked crimson ink circles, taut strings, typewriter tags, rubber stamps) with seamless 12fps boiling-ink vintage 2D reconstructions (`copperplate` / `cyanotype`), delivered as a standalone HTML + 1080p MP4 (`-14 LUFS`).
+## Animation and film
 
-## Shared Helper
+| Workflow | When to use it |
+| --- | --- |
+| [Image to Animation · 一张图生成动画](image-to-animation/) | Start with a photo or illustration. Plan a sequence, test the hardest two seconds, and adjust timing, reflections, and camera cuts. Includes three editable Three.js scenes and five experiments. |
+| [Surreal Short Film · 超现实短片](surreal-short-film/) | Turn a story idea into a shot plan, build scenes in Blender, and check picture, sound, and delivery settings. |
+| [Gemini Neon Animation](gemini-neon-animation/SKILL.md) | Build WebGL animations with Gemini 4 Neon. Export a standalone HTML scene and a 1080p MP4. Start with the [copyable prompt](gemini-neon-animation/prompts/copy-paste-prompt.md). |
+| [Gemini Neon Cinematic](gemini-neon-cinematic/SKILL.md) | Animate hand-drawn 2D scenes with ink lines, painted backgrounds, and character acting on twos. |
+| [Gemini Neon Documentary](gemini-neon-documentary/SKILL.md) | Combine archival photographs, a moving evidence board, illustrated reconstructions, and narration. |
+| [Gemini Neon Video Cloner](gemini-neon-video-cloner/) | Study the timing and layout of a motion graphics reference and adapt the design to a new brand. |
 
-The skills use `_shared/scripts/youtube_growth_automation.py` for YouTube collection, scoring, structured outputs, and HTML reports. Keep `_shared` next to the six skill directories so the relative commands in each `SKILL.md` continue to work.
+See the individual Gemini Neon templates for rendering requirements and optional Gemini TTS and Google Lyria audio setup. Keep local keys in `.env` and out of Git.
 
-The helper uses the Python standard library. Transcript collection optionally uses:
+## YouTube research, titles, and scripts
+
+| Task | Skill |
+| --- | --- |
+| Define a five-ring audience and choose a content mix | [Audience Bullseye Builder](youtube-audience-bullseye-builder/SKILL.md) |
+| Find timely topics that fit the channel | [Trend Jacking Finder](youtube-trend-jacking-finder/SKILL.md) |
+| Spot competitor videos performing above their channel baseline | [Competitor Outlier Pulse](youtube-competitor-outlier-pulse/SKILL.md) |
+| Compare stronger and weaker uploads to find patterns | [Channel Deep Analysis](youtube-channel-deep-analysis/SKILL.md) |
+| Write and score titles for clarity, specificity, and click intent | [Title Strategist](youtube-title-strategist/SKILL.md) |
+| Build a hook, pacing plan, visual beats, and payoff | [Retention Script Builder](youtube-retention-script-builder/SKILL.md) |
+
+### Shared YouTube helper
+
+Keep [`_shared`](_shared/scripts/youtube_growth_automation.py) alongside the six `youtube-*` folders. Their commands use relative paths for data collection, scoring, and reports. The animation examples run independently of this helper.
+
+The helper uses the Python standard library. For optional transcript collection, run
 
 ```bash
 pip install youtube-transcript-api
 ```
 
-Live YouTube search and channel collection require a YouTube Data API key:
+For live YouTube search and channel collection, set a YouTube Data API key in your shell. In PowerShell, use
 
 ```powershell
 $env:YOUTUBE_API_KEY="your_api_key_here"
 ```
 
-## Repository Layout
+## More production resources
 
-```text
-_shared/
-  scripts/youtube_growth_automation.py
-youtube-audience-bullseye-builder/
-youtube-channel-deep-analysis/
-youtube-competitor-outlier-pulse/
-youtube-retention-script-builder/
-youtube-title-strategist/
-youtube-trend-jacking-finder/
-gemini-neon-animation/
-gemini-neon-cinematic/
-gemini-neon-documentary/
-plugin/
-  stickman-2d-studio/
-```
-
-Each skill directory includes its `SKILL.md`, agent metadata, and output template.
+- [Stickman 2D Studio](plugin/stickman-2d-studio/) includes a story-planning skill and a 2D stickman animation skill.
+- [Long-form starter kit](gemini-neon-longform-starter-kit/) covers visual direction, audio sync, thumbnails, and final review.
+- [Zelva 风格全自动动画流水线实操手册](Zelva风格全自动动画流水线_实操手册.md) provides a Chinese production walkthrough.
