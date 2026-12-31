@@ -10,6 +10,7 @@ Agent skills and production tools for YouTube creators. Research a topic, write 
 | --- | --- |
 | [Image to Animation · 一张图生成动画](image-to-animation/) | Start with a photo or illustration. Plan a sequence, test the hardest two seconds, and adjust timing, reflections, and camera cuts. Includes three editable Three.js scenes and five experiments. |
 | [Surreal Short Film · 超现实短片](surreal-short-film/) | Turn a story idea into a shot plan, build scenes in Blender, and check picture, sound, and delivery settings. |
+| [Cinematic AI Music Video · 电影级 AI 音乐 MV](cinematic-ai-mv/) | End-to-end AI music video workflow: climax cold-start & Demucs/Whisper audio lock, 0-cost 4-view character consistency, 4 physical pitfall rescues, 2-stage dry-vocal lip-sync with FFT sync, native 9:16 art calligraphy subtitles, and 6-gate 24fps QA. |
 | [Gemini Neon Animation](gemini-neon-animation/SKILL.md) | Build WebGL animations with Gemini 4 Neon. Export a standalone HTML scene and a 1080p MP4. Start with the [copyable prompt](gemini-neon-animation/prompts/copy-paste-prompt.md). |
 | [Gemini Neon Cinematic](gemini-neon-cinematic/SKILL.md) | Animate hand-drawn 2D scenes with ink lines, painted backgrounds, and character acting on twos. |
 | [Gemini Neon Documentary](gemini-neon-documentary/SKILL.md) | Combine archival photographs, a moving evidence board, illustrated reconstructions, and narration. |
